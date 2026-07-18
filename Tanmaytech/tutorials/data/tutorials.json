@@ -1,0 +1,50 @@
+[
+  {
+    "id": "virtualization",
+    "title": "Enable Virtualization on Windows 11",
+    "category": "Windows",
+    "thumbnail": "../images/virtualization.png",
+    "video": "",
+    "difficulty": "Easy",
+    "time": "5 minutes",
+    "description": "Learn how to enable Intel VT-x or AMD-V in BIOS."
+  },
+  {
+    "id": "twrp",
+    "title": "Install TWRP on Motorola A/B Devices",
+    "category": "Android",
+    "thumbnail": "../images/twrp.png",
+    "video": "https://www.youtube.com/embed/G_lVNwMqUp8",
+    "difficulty": "Medium",
+    "time": "10 minutes",
+    "description": "Install TWRP Recovery on Motorola A/B devices safely.",
+    "steps": [
+      {
+        "title": "Download Required Files",
+        "text": "Download the TWRP image for your device."
+      },
+      {
+        "title": "Reboot to Bootloader",
+        "command": "adb reboot bootloader"
+      },
+      {
+        "title": "Flash Boot Image",
+        "command": "fastboot flash boot boot.img"
+      },
+      {
+        "title": "Reboot to Recovery",
+        "command": "fastboot reboot recovery"
+      }
+    ]
+  },
+  {
+    "id": "arch-install",
+    "title": "Install Arch Linux",
+    "category": "Linux",
+    "thumbnail": "../images/arch.png",
+    "video": "",
+    "difficulty": "Hard",
+    "time": "30 minutes",
+    "description": "A beginner-friendly guide to installing Arch Linux."
+  }
+]

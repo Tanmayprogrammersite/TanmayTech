@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Enable Virtualization - TanmayTech</title>
+
+<link rel="stylesheet" href="../style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>💻 TanmayTech</h1>
+</div>
+
+<nav>
+<a href="../index.html">🏠 Home</a>
+<a href="../index.html#tutorials">Tutorials</a>
+</nav>
+
+</header>
+
+<div class="tutorial-layout">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<h2>Contents</h2>
+
+<ul>
+
+<li><a href="#intro">📖 Introduction</a></li>
+<li><a href="#requirements">🖥 Requirements</a></li>
+<li><a href="#bios">⚙ Enter BIOS</a></li>
+<li><a href="#enable">✅ Enable Virtualization</a></li>
+<li><a href="#verify">✔ Verify</a></li>
+
+</ul>
+
+</aside>
+
+<!-- Main Content -->
+
+<main class="tutorial">
+
+<img src="../images/virtualization.png" class="banner">
+
+<h1 id="intro">Enable Virtualization on Windows 11</h1>
+
+<p>
+
+This guide shows how to enable Intel VT-x or AMD-V on almost any Windows laptop or desktop.
+
+</p>
+
+<div class="info-box">
+
+<strong>Difficulty:</strong> ⭐ Easy
+
+<br>
+
+<strong>Time:</strong> 3-5 Minutes
+
+</div>
+
+<h2>🎥 Video Tutorial</h2>
+
+<iframe
+width="100%"
+height="450"
+src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+allowfullscreen>
+</iframe>
+
+<h2 id="requirements">Requirements</h2>
+
+<ul>
+
+<li>Windows PC</li>
+
+<li>Administrator Access</li>
+
+<li>BIOS Access</li>
+
+</ul>
+
+<h2 id="bios">Step 1 - Enter BIOS</h2>
+
+<p>
+
+Restart your computer.
+
+While the manufacturer logo appears, press one of these keys repeatedly:
+
+</p>
+
+<div class="code-box">
+
+<code id="cmd1">
+
+F2 / Delete / Esc / F10 / F12
+
+</code>
+
+<button onclick="copyCommand('cmd1')">
+
+Copy
+
+</button>
+
+</div>
+
+<div class="tip">
+
+💡 Tip: Dell usually uses F2.
+
+</div>
+
+<h2 id="enable">Step 2 - Enable Virtualization</h2>
+
+<p>
+
+Navigate to
+
+</p>
+
+<div class="code-box">
+
+<code id="cmd2">
+
+Advanced → CPU Configuration → Intel Virtualization Technology
+
+</code>
+
+<button onclick="copyCommand('cmd2')">
+
+Copy
+
+</button>
+
+</div>
+
+<p>
+
+Change the option to
+
+</p>
+
+<div class="code-box">
+
+<code id="cmd3">
+
+Enabled
+
+</code>
+
+<button onclick="copyCommand('cmd3')">
+
+Copy
+
+</button>
+
+</div>
+
+Save changes and restart.
+
+<h2 id="verify">Step 3 - Verify</h2>
+
+Press
+
+<div class="code-box">
+
+<code id="cmd4">
+
+Ctrl + Shift + Esc
+
+</code>
+
+<button onclick="copyCommand('cmd4')">
+
+Copy
+
+</button>
+
+</div>
+
+Open
+
+Performance → CPU
+
+You should see
+
+<div class="code-box">
+
+<code id="cmd5">
+
+Virtualization : Enabled
+
+</code>
+
+<button onclick="copyCommand('cmd5')">
+
+Copy
+
+</button>
+
+</div>
+
+<div class="warning">
+
+⚠ If Virtualization still says Disabled, double-check that you saved the BIOS settings before exiting.
+
+</div>
+
+<hr>
+
+<div class="navigation">
+
+<a href="../index.html">
+
+<button>🏠 Back Home</button>
+
+</a>
+
+<a href="twrp.html">
+
+<button>Next ➜</button>
+
+</a>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="../script.js"></script>
+
+</body>
+</html>
